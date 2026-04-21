@@ -1,6 +1,6 @@
 Flask==3.0.3
 requests
 kafka-python
-python-dotenv==0.21.0
+python-dotenv==1.2.2
 psycopg2-binary
 
